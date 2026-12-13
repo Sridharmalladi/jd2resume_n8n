@@ -1,10 +1,6 @@
 # jd2resume_n8n
 
-Paste a job description, get back a one-page tailored PDF resume. Webhook in, PDF out — no UI, no accounts.
-
-Built on self-hosted n8n. Calls the Anthropic API twice per request (once to read the JD, once to rewrite the resume), validates character budgets, renders to HTML, converts via Gotenberg, and confirms single-page output before saving.
-
----
+A self-hosted workflow that accepts a job description and returns a tailored, one-page PDF resume. It uses Anthropic to draft the text, checks its length, and renders the PDF with Gotenberg.
 
 ## Architecture
 
